@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Public beta 1.0.9-beta.14** — [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.9-beta.14). Free for personal, noncommercial use. This build fixes the console window edge by clearing the titled window frame and adding an opaque console backing, while preserving the standard window controls, the hit-test-transparent titlebar fill and exact desktop restoration. Engines, saves and existing launch profiles are unchanged. The update-and-quit path remains the one verified end to end.
+**Public beta 1.0.10-beta.15** refreshes the bundled engines at startup, addresses Steam installation and prerequisite failures, improves controller input and light-mode sign-in, and recognizes additional automatic cloud-save locations. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.10-beta.15/WehniX-Launcher-1.0.10-beta.15.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.10-beta.15)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
@@ -32,7 +32,7 @@ Download the beta DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher
 
 ## Updates
 
-The launcher checks published releases automatically. It verifies downloads with the pinned publisher key and installs app updates on idle quit. After an app update, WehniX prepares newer bundled engine versions when games and save operations finish. Pinned games keep their existing engine version. The release website shows the current beta download automatically.
+The launcher checks published releases automatically. It verifies downloads with the pinned publisher key and installs app updates on idle quit. After setup, each launch stages and verifies fresh copies of the bundled engines when games and save operations are idle. Separately approved engine updates and pinned runtime versions are preserved. The release website shows the current beta download automatically.
 
 [Terms](https://wehnix-launcher.wehnit-studios.workers.dev/tos.html) · [Privacy](https://wehnix-launcher.wehnit-studios.workers.dev/privacy.html)
 
