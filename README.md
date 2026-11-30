@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Public beta 1.0.10-beta.15** refreshes the bundled engines at startup, addresses Steam installation and prerequisite failures, improves controller input and light-mode sign-in, and recognizes additional automatic cloud-save locations. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.10-beta.15/WehniX-Launcher-1.0.10-beta.15.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.10-beta.15)
+**Public beta 1.0.11-beta.16** fixes the blank GOG sign-in window after password entry. The launcher now picks up GOG’s one-time code automatically. If you need to finish in your default browser, the sign-in sheet includes a button for that. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.11-beta.16/WehniX-Launcher-1.0.11-beta.16.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.11-beta.16)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
