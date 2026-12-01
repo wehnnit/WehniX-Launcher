@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Public beta 1.0.11-beta.16** fixes the blank GOG sign-in window after password entry. The launcher now picks up GOG’s one-time code automatically. If you need to finish in your default browser, the sign-in sheet includes a button for that. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.11-beta.16/WehniX-Launcher-1.0.11-beta.16.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.11-beta.16)
+**Public beta 1.0.12-beta.17** fixes console scrolling and recurring Linux engine repair warnings, adds device-specific controller mappings, and adjusts Rocket League’s default Linux display scaling. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.12-beta.17/WehniX-Launcher-1.0.12-beta.17.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.12-beta.17)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
@@ -32,7 +32,7 @@ Download the beta DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher
 
 ## Updates
 
-The launcher checks published releases automatically. It verifies downloads with the pinned publisher key and installs app updates on idle quit. After setup, each launch stages and verifies fresh copies of the bundled engines when games and save operations are idle. Separately approved engine updates and pinned runtime versions are preserved. The release website shows the current beta download automatically.
+The launcher checks published releases automatically. It verifies downloads with the pinned publisher key and installs app updates on idle quit. After setup, startup verifies the installed engines before opening the library and reuses healthy copies. The launcher can repair a damaged bundled installation while games and save operations are idle. Separately approved engine updates and pinned runtime versions are preserved. The release website shows the current beta download automatically.
 
 [Terms](https://wehnix-launcher.wehnit-studios.workers.dev/tos.html) · [Privacy](https://wehnix-launcher.wehnit-studios.workers.dev/privacy.html)
 
