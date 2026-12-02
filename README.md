@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Public beta 1.1.0-beta.24** makes the sponsored line marketplace-only: WehniX and Freemilk house advertising is disabled on the placement and rejected by the client. If no paid Adviverse advertiser fills a request, the line stays blank. Ad delivery now sends one auction request per 60-second refresh, with at most one retry when the auction repeats the current creative; the old six-request candidate pool is gone. The beta also includes the revalidated engine setup, app-update and tamper-rejection paths. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.0-beta.24/WehniX-Launcher-1.1.0-beta.24.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.0-beta.24)
+**Public beta 1.1.0-beta.24** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.0-beta.24/WehniX-Launcher-1.1.0-beta.24.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.0-beta.24)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
