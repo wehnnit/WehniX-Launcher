@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Public beta 1.0.13-beta.18** adds an optional sponsored line that keeps the launcher free, together with the beta 17 console scrolling and engine-repair fixes. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.13-beta.18/WehniX-Launcher-1.0.13-beta.18.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.13-beta.18)
+**Public beta 1.0.13-beta.19** makes the sponsored line permanent: it is always on in the Library and console, with no switch, and still never covers a game or interrupts play. The beta 18 sponsored line and the beta 17 console scrolling and engine-repair fixes are included. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.0.13-beta.19/WehniX-Launcher-1.0.13-beta.19.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.0.13-beta.19)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
