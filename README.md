@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.0** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.0/WehniX-Launcher-1.1.0.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.0)
+**WehniX Launcher 1.1.1** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.1/WehniX-Launcher-1.1.1.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.1)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
