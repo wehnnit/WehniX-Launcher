@@ -2,13 +2,13 @@
 
 # WehniX Launcher
 
-![Beta](https://img.shields.io/badge/status-beta-62b5ff) ![macOS 26.4+](https://img.shields.io/badge/macOS-26.4%2B-101826) ![Proprietary](https://img.shields.io/badge/license-proprietary-6b7280)
+![Stable](https://img.shields.io/badge/status-stable-62b5ff) ![macOS 26.4+](https://img.shields.io/badge/macOS-26.4%2B-101826) ![Proprietary](https://img.shields.io/badge/license-proprietary-6b7280)
 
 [Website](https://wehnix-launcher.wehnit-studios.workers.dev) · [Releases](https://github.com/wehnnit/WehniX-Launcher/releases) · [Report a bug](https://github.com/wehnnit/WehniX-Launcher/issues)
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Public beta 1.1.0-beta.24** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.0-beta.24/WehniX-Launcher-1.1.0-beta.24.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.0-beta.24)
+**WehniX Launcher 1.1.0** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.0/WehniX-Launcher-1.1.0.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.0)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
@@ -28,17 +28,17 @@ Connect a PlayStation 4, PlayStation 5 or Xbox controller over USB or Bluetooth 
 
 ## Installation
 
-Download the beta DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For an ad-hoc signed beta, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Keep additional free space available for game installs and runtime updates.
+Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Keep additional free space available for game installs and runtime updates.
 
 ## Updates
 
-The launcher checks published releases automatically. It verifies downloads with the pinned publisher key and installs app updates on idle quit. After setup, startup verifies the installed engines before opening the library and reuses healthy copies. The launcher can repair a damaged bundled installation while games and save operations are idle. Separately approved engine updates and pinned runtime versions are preserved. The release website shows the current beta download automatically.
+The launcher checks published releases automatically. It verifies downloads with the pinned publisher key and installs app updates on idle quit. After setup, startup verifies the installed engines before opening the library and reuses healthy copies. The launcher can repair a damaged bundled installation while games and save operations are idle. Separately approved engine updates and pinned runtime versions are preserved. The release website shows the current download automatically.
 
 [Terms](https://wehnix-launcher.wehnit-studios.workers.dev/tos.html) · [Privacy](https://wehnix-launcher.wehnit-studios.workers.dev/privacy.html)
 
 ## Support
 
-Report beta bugs through [Issues](https://github.com/wehnnit/WehniX-Launcher/issues). Include macOS version, Mac chip, RAM, launcher version, selected runtime and steps to reproduce. Redact account identifiers, tokens and personal paths from logs. Save files and installed games should be backed up before beta testing.
+Report bugs through [Issues](https://github.com/wehnnit/WehniX-Launcher/issues). Include macOS version, Mac chip, RAM, launcher version, selected runtime and steps to reproduce. Redact account identifiers, tokens and personal paths from logs. Save files and installed games should be backed up before testing a new runtime.
 
 ## License
 
