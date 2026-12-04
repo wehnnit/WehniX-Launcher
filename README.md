@@ -8,6 +8,8 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
+**Controller update 1.1.3** is available for an existing 1.1.2 installation. Quit the launcher and its games when you are ready to update. Open the controller patcher, select your 1.1.2 app, and choose a folder for the updated copy. Open that copy to use the new controller support. [Get the 1.1.3 controller update](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.3)
+
 **WehniX Launcher 1.1.2** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.2/WehniX-Launcher-1.1.2.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.2)
 
 ![WehniX Launcher library](assets/launcher-library.png)
@@ -16,7 +18,7 @@ A native Mac launcher for managing game libraries, Windows runtimes and game ses
 
 Connect a PlayStation 4, PlayStation 5 or Xbox controller over USB or Bluetooth and the launcher opens a console layout with your library. Opening a game shows the saved runtime, graphics and launch settings before you press Play, and starting still needs an explicit button press. Moving the mouse, trackpad or keyboard returns to the desktop layout, and controller input brings the console layout back. The behaviour can be turned off in Settings → Controller.
 
-For games that use XInput with a DualSense, choose D3DMetal Wine (GPTK) or the Linux runtime in the game’s settings. Stock Wine 11.21.16 exposes the DualSense through DirectInput. Games that require Microsoft GameInput need a working implementation of that API. The bundled runtimes currently lack one. Button icons depend on the game.
+Version 1.1.3 adds DualSense XInput support in stock Wine 11.21.17 and fixes missing SDL controller buttons in D3DMetal Wine. Native 64-bit games that import the older GameInput interface can use a compatible Microsoft redistributable already supplied by the game or installed in its bottle. Input support and button prompts depend on the game.
 
 ## Requirements
 
