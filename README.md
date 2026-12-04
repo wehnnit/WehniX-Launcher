@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.3** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the full Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.3/WehniX-Launcher-1.1.3.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.3)
+**WehniX Launcher 1.1.4** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the full Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/WehniX-Launcher-1.1.4.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.4)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
@@ -16,7 +16,7 @@ A native Mac launcher for managing game libraries, Windows runtimes and game ses
 
 Connect a PlayStation 4, PlayStation 5 or Xbox controller over USB or Bluetooth and the launcher opens a console layout with your library. Opening a game shows the saved runtime, graphics and launch settings before you press Play, and starting still needs an explicit button press. Moving the mouse, trackpad or keyboard returns to the desktop layout, and controller input brings the console layout back. The behaviour can be turned off in Settings → Controller.
 
-Version 1.1.3 adds DualSense XInput support in stock Wine 11.21.17 and fixes missing SDL controller buttons in D3DMetal Wine. Native 64-bit games that import the older GameInput interface can use a compatible Microsoft redistributable already supplied by the game or installed in its bottle. Input support and button prompts depend on the game.
+Version 1.1.4 fixes duplicate registrations of the same wired DualSense. For the Steam edition of Gears of War: E-Day on D3DMetal Wine, it selects native DualSense input on an idle game environment when only DualSense controllers are connected and no custom mappings are installed. Other setups keep their existing mappings, including the stock Wine and Logitech layouts. Native 64-bit games that import the older GameInput interface can use a compatible Microsoft redistributable already supplied by the game or installed in its bottle. Input support and button prompts depend on the game.
 
 ## Requirements
 
@@ -30,7 +30,7 @@ Version 1.1.3 adds DualSense XInput support in stock Wine 11.21.17 and fixes mis
 
 ## Installation
 
-Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update carries over the gaming components from 1.1.2 automatically. Keep additional free space available for game installs and runtime updates.
+Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update automatically carries over verified gaming components from an existing 1.1.2 installation or a previously set up 1.1.3 installation. Keep additional free space available for game installs and runtime updates.
 
 ## Updates
 
