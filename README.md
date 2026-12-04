@@ -8,9 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**Controller update 1.1.3** is available for an existing 1.1.2 installation. Quit the launcher and its games when you are ready to update. Open the controller patcher, select your 1.1.2 app, and choose a folder for the updated copy. Open that copy to use the new controller support. [Get the 1.1.3 controller update](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.3)
-
-**WehniX Launcher 1.1.2** is free to use. It includes verified engine setup, automatic app updates and download integrity checks. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.2/WehniX-Launcher-1.1.2.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.2)
+**WehniX Launcher 1.1.3** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the full Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.3/WehniX-Launcher-1.1.3.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.3)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
@@ -22,17 +20,17 @@ Version 1.1.3 adds DualSense XInput support in stock Wine 11.21.17 and fixes mis
 
 ## Requirements
 
-| | Current bundled gaming configuration |
+| | Windows gaming configuration |
 | --- | --- |
 | Mac | Apple silicon required for the combined bundled gaming configuration. Intel runtime support depends on runtime and game. |
 | macOS | macOS 26.4 or later for the combined bundled gaming configuration. The launcher interface has an older OS floor, but bundled native Wine and Linux D3DMetal require 26.4. |
 | Memory | 16 GB RAM recommended, with 32 GB or more recommended for demanding games. These are recommendations. A tested minimum has not been established. Current development verification uses an M4 Pro with 48 GB. |
-| Storage | Approximately 2 GB for the app bundle. Plan for at least 15 GB of free space for app installation and initial runtime setup, plus each game's requirements. Keep 20 GB or more available when updating runtimes. These are storage planning recommendations. Runtime extraction, caches and retained recovery versions vary by usage. |
+| Storage | Existing Windows gaming components occupy approximately 2 GB before extraction. Plan for at least 15 GB of free space for app installation and initial runtime setup, plus each game's requirements. Keep 20 GB or more available when updating runtimes. These are storage planning recommendations. Runtime extraction, caches and retained recovery versions vary by usage. |
 | Compatibility | Support varies by game, graphics backend and runtime. Compatibility and performance on every Mac or game have not been established. |
 
 ## Installation
 
-Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Keep additional free space available for game installs and runtime updates.
+Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update carries over the gaming components from 1.1.2 automatically. Keep additional free space available for game installs and runtime updates.
 
 ## Updates
 
