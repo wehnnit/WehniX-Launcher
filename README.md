@@ -8,9 +8,17 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.4** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the full Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/WehniX-Launcher-1.1.4.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.4)
+**WehniX Launcher 1.1.5** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.5/WehniX-Launcher-1.1.5.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.5)
 
 ![WehniX Launcher library](assets/launcher-library.png)
+
+## External game storage
+
+In **Settings → Storage**, choose **Move All Games** to move eligible Steam, Epic and GOG installations to an external drive. To move one game, open its details and choose **Move Game**. Select the drive in Finder and keep it connected until WehniX finishes verifying the copy. Use **Move Game Back to This Mac** in game details to return it to internal storage.
+
+Accounts, library records, engines and Wine environments stay in Application Support. Games keep their existing launch paths and per-game settings. Saves a game writes into its own installation directory travel with that game. Store cloud saves follow the title’s existing support and account settings.
+
+Use an external HDD or SSD that macOS mounts locally with write access. Each moved game uses a growable disk image. On a test 8 TB exFAT volume, each empty image used approximately 0.8 GB before adding game files. Close the game and finish downloads and save sync before moving or ejecting the drive. Reconnect the drive before playing a moved game. Other games on the Mac remain available. Manually imported executables stay in their original locations. Move a game back before uninstalling it through the launcher.
 
 ## Controller layout
 
@@ -30,7 +38,7 @@ Version 1.1.4 fixes duplicate registrations of the same wired DualSense. For the
 
 ## Installation
 
-Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update automatically carries over verified gaming components from an existing 1.1.2 installation or a previously set up 1.1.3 installation. Keep additional free space available for game installs and runtime updates.
+Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update automatically carries over verified gaming components from an existing 1.1.2 installation or a previously set up 1.1.3 or 1.1.4 installation. Keep additional free space available for game installs and runtime updates.
 
 ## Updates
 
