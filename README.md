@@ -8,11 +8,13 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.6** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.6/WehniX-Launcher-1.1.6.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.6)
+**WehniX Launcher 1.1.7** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.7/WehniX-Launcher-1.1.7.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.7)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
 ## External game storage
+
+Choose **Uninstall** in a Steam game’s details or **Manage → Uninstall** for Epic and GOG. WehniX removes the game directly from its current drive. For an external install, connect the original drive and keep it connected until removal finishes. You don’t need room for a second copy on your Mac. Uninstalling deletes any saves and mods inside the game folder. Saves stored elsewhere and Wine environments are kept.
 
 When you install a new Steam, Epic or GOG game through WehniX, choose **This Mac** or **Choose External Drive…**. Select a connected, writable drive in Finder to download the game files directly to it. Reconnect that drive to resume the download, update the game or play.
 
@@ -20,7 +22,7 @@ In **Settings → Storage**, choose **Move All Games** to move eligible Steam, E
 
 Accounts, library records, engines and Wine environments stay in Application Support. Games keep their existing launch paths and per-game settings. Saves a game writes into its own installation directory travel with that game. Store cloud saves follow the title’s existing support and account settings.
 
-Use an external HDD or SSD that macOS mounts locally with write access. Each moved game uses a growable disk image. On a test 8 TB exFAT volume, each empty image used approximately 0.8 GB before adding game files. Close the game and finish downloads and save sync before moving or ejecting the drive. Reconnect the drive before playing a moved game. Other games on the Mac remain available. Manually imported executables stay in their original locations. Move a game back before uninstalling it through the launcher.
+Use an external HDD or SSD that macOS mounts locally with write access. Each moved game uses a growable disk image. On a test 8 TB exFAT volume, each empty image used approximately 0.8 GB before adding game files. Close the game and finish downloads and save sync before moving or ejecting the drive. Reconnect the drive before playing a moved game. Other games on the Mac remain available. Manually imported executables stay in their original locations.
 
 ## Controller layout
 
