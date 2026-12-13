@@ -8,33 +8,28 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.12** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.12/WehniX-Launcher-1.1.12.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.12)
+**WehniX Launcher 1.1.13** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.13/WehniX-Launcher-1.1.13.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.13)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
-## Resume a stopped Steam download
+## Play with Mods
 
-If **Resume** stops at a prerequisite error after checking files, update to **1.1.12**, reopen the game page and select **Resume**. Keep your download in place. WehniX reuses verified files.
+Open an installed Windows game from Steam, Epic Games or GOG and use **Mods → Choose Mods Folder**. Select a trusted, unpacked folder outside the installation. **Play with Mods** uses it for that session. **Play** skips the linked folder. **Remove Link** leaves the originals in place. Back up your saves first. Mods can affect synced saves and online play.
 
-WehniX now recognizes six Steam .NET Framework 4.x packages and uses the engine’s managed runtime. We tested a simulated install and retry with the .NET 4.5.2 layout used by Batman™: Arkham Knight. Full installation and gameplay remain unverified. If another setup instruction fails, report the game name and the error, including any Steam depot number shown.
+- **Batman™: Arkham Knight** supports additive suit packs intended for a numbered DLC folder. Select the named suit folder itself. WehniX prefers DLC/401620 when present. A standalone numbered DLC folder containing Content/BmGame packages is also supported.
+- **Unreal games** that load nested mod directories can use a pack containing a matching `Project/Content/Paks/~mods/` tree. Keep paired .utoc and .ucas files together.
+- **Game-specific data packs** can include a `wehnix-mod.json` alongside their data. The in-app example shows the required store and game ID. The game must scan subfolders of the specified destination. Supported destinations are `Mods`, `Data/Mods`, `Content/Mods`, `Addons` and `Plugins/Mods`.
+- **Stardew Valley** on Steam and GOG reads the selected directory through [Windows SMAPI](https://smapi.io/). Install SMAPI in the game folder first, then choose the parent of your unpacked mod folders. Use **Play with Mods** instead of the previous toggle.
 
-This release also includes the 1.1.11 fix for missing file lists on unpublished Steam entries.
+For data packs WehniX creates a temporary subfolder named after the chosen pack, then removes unchanged staged files when the game exits. Keep your drive connected and allow room for a copy. Existing files are never replaced. Unknown layouts, installers and file replacement packs are unsupported. Metadata and folder checks cannot guarantee gameplay compatibility or safety.
+
+This update also corrects Steam Cloud save names under macOS directory aliases and prevents empty backup folders after idle sync checks.
 
 ## Missing components
 
 **Why can’t I see Download & Restore Components?** WehniX shows this button in **Settings → Engine & Graphics** only when it can’t verify or recover the required launcher components at startup. If the components pass verification, the button stays hidden. That’s expected, even when a game download fails. Restoring launcher components can’t replace a missing Steam game file list or sync saves.
 
 If the button appears, use it to download the verified 1.9 GB installer and import the required components. You can also select a full 1.1.2 launcher you already have.
-
-## Stardew Valley mods
-
-The Windows edition of Stardew Valley on Steam and GOG now has an optional **Choose Mods Folder** control. This first release supports [SMAPI](https://smapi.io/) with Wine and the Linux engine. Gameplay with mods has not been verified on a live installation.
-
-1. Install Windows SMAPI in the game folder. Back up your saves and unpack mods you trust into separate subfolders of a dedicated Mods folder.
-2. In Stardew Valley’s game details, choose the parent folder. You can keep it on your Mac or a connected drive. Selecting it enables **Launch with Mods**.
-3. Press **Play**. To return to your usual launch settings, turn off **Launch with Mods**. **Forget Folder** clears the selection and leaves the files alone.
-
-Keep the drive connected while playing. If the folder moves, select it again. Mods run code and can change saves. Keep your mod collection outside the game folder if you want it to survive a game uninstall.
 
 ## External game storage
 
