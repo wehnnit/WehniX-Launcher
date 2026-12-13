@@ -8,15 +8,15 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.10** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.10/WehniX-Launcher-1.1.10.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.10)
+**WehniX Launcher 1.1.11** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.11/WehniX-Launcher-1.1.11.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.11)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
-## Known issue with Steam downloads
+## Resume a stopped Steam download
 
-A game can appear in your Steam library while its download is incomplete. WehniX also needs a file list, called a manifest, for that version of the game. If WehniX can’t identify the list, installation stops and previously downloaded files are kept.
+If you saw a missing file list error, update to **1.1.11**, open the game and choose **Resume**. Keep your unfinished download. WehniX checks the files and reuses valid data.
 
-The previous message “Steam did not provide a required file list” doesn’t establish why the list was unavailable or indicate that your account was denied access. We haven’t determined whether the list was missing from the response or WehniX couldn’t read it. **Version 1.1.10 clarifies the installation status. The download issue remains unresolved.**
+Some Steam licenses include entries with no files in the current public build. Earlier versions could stop the whole download on one of those entries. WehniX now skips them when it has complete build information. We verified the download plan using public metadata for Batman™: Arkham Knight and a simulated license. Full installation and gameplay remain untested for that title.
 
 ## Missing components
 
