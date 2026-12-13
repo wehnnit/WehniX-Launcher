@@ -14,7 +14,9 @@ A native Mac launcher for managing game libraries, Windows runtimes and game ses
 
 ## Missing components
 
-If WehniX reports missing launcher components, open **Settings → Engine & Graphics → Download & Restore Components**. WehniX downloads the official 1.9 GB installer, verifies it, and imports the required files without launching the older app. You can also select a full 1.1.2 launcher you already have. A healthy component cache needs no download.
+**Why can’t I see Download & Restore Components?** WehniX shows this button in **Settings → Engine & Graphics** only when it can’t verify or recover the required launcher components at startup. If the components pass verification, the button stays hidden. That’s expected, even when a game download fails. Restoring launcher components can’t replace a missing Steam game file list or sync saves.
+
+If the button appears, use it to download the verified 1.9 GB installer and import the required components. You can also select a full 1.1.2 launcher you already have.
 
 ## Stardew Valley mods
 
