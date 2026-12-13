@@ -8,9 +8,19 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.7** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.7/WehniX-Launcher-1.1.7.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.7)
+**WehniX Launcher 1.1.8** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.8/WehniX-Launcher-1.1.8.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.8)
 
 ![WehniX Launcher library](assets/launcher-library.png)
+
+## Stardew Valley mods
+
+The Windows edition of Stardew Valley on Steam and GOG now has an optional **Choose Mods Folder** control. This first release supports [SMAPI](https://smapi.io/) with Wine and the Linux engine. Gameplay with mods has not been verified on a live installation.
+
+1. Install Windows SMAPI in the game folder. Back up your saves and unpack mods you trust into separate subfolders of a dedicated Mods folder.
+2. In Stardew Valley’s game details, choose the parent folder. You can keep it on your Mac or a connected drive. Selecting it enables **Launch with Mods**.
+3. Press **Play**. To return to your usual launch settings, turn off **Launch with Mods**. **Forget Folder** clears the selection and leaves the files alone.
+
+Keep the drive connected while playing. If the folder moves, select it again. Mods run code and can change saves. Keep your mod collection outside the game folder if you want it to survive a game uninstall.
 
 ## External game storage
 
