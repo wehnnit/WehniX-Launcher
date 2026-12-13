@@ -8,9 +8,13 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.8** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.8/WehniX-Launcher-1.1.8.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.8)
+**WehniX Launcher 1.1.9** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.9/WehniX-Launcher-1.1.9.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.9)
 
 ![WehniX Launcher library](assets/launcher-library.png)
+
+## Missing components
+
+If WehniX reports missing launcher components, open **Settings → Engine & Graphics → Download & Restore Components**. WehniX downloads the official 1.9 GB installer, verifies it, and imports the required files without launching the older app. You can also select a full 1.1.2 launcher you already have. A healthy component cache needs no download.
 
 ## Stardew Valley mods
 
@@ -52,7 +56,7 @@ Version 1.1.4 fixes duplicate registrations of the same wired DualSense. For the
 
 ## Installation
 
-Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update automatically carries over verified gaming components from an existing 1.1.2 installation or a previously set up 1.1.3, 1.1.4 or 1.1.5 installation. Keep additional free space available for game installs and runtime updates.
+Download the DMG from [Releases](https://github.com/wehnnit/WehniX-Launcher/releases), open it and drag WehniX Launcher to Applications. For this ad-hoc signed release, macOS may require you to open System Settings → Privacy & Security and choose Open Anyway after the first launch attempt. An ad-hoc signature does not provide Apple Developer ID publisher verification or notarization. Review the release notes and checksum before approving it. Launch from Applications and follow setup. Native Mac games work on a fresh installation. Windows games need a compatible engine. The in-app update automatically carries over verified gaming components from a compatible earlier installation. Keep additional free space available for game installs and runtime updates.
 
 ## Updates
 
