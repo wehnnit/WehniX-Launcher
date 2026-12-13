@@ -2,13 +2,13 @@
 
 The proprietary launcher license applies only to original WehniX software. Wine, FEX, DXMT, LLVM, Neptune and other components retain their own licenses and source rights.
 
-The 1.1.11 updater reuses verified Wine, Game Porting Toolkit and Linux runtime files from the user’s previous installation. The stock Wine controller driver and SDL library are distributed with corresponding source. [Controller sources](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/wx-wine-11.21.17-controller-sources.tar.gz)
+The 1.1.12 updater reuses verified Wine, Game Porting Toolkit and Linux runtime files from the user’s previous installation. The stock Wine controller driver and SDL library are distributed with corresponding source. [Controller sources](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/wx-wine-11.21.17-controller-sources.tar.gz)
 
-Version 1.1.11 ships the same modified GPL-3.0 Obelisk controller helper with SDL 3.4.18. Its source archive contains the helper source, the SDL release source, licenses, and the build script. [Controller helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/WehniX-Controller-Helper-1.1.4-source.tar.gz)
+Version 1.1.12 ships the same modified GPL-3.0 Obelisk controller helper with SDL 3.4.18. Its source archive contains the helper source, the SDL release source, licenses, and the build script. [Controller helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/WehniX-Controller-Helper-1.1.4-source.tar.gz)
 
-Version 1.1.11 includes the direct-store helper used for Epic and GOG installs. The source archive includes its external-drive free-space change. [Direct-store helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.11/DirectStoreHelper.Source.zip)
+Version 1.1.12 includes the direct-store helper used for Epic and GOG installs. The source archive includes its external-drive free-space change. [Direct-store helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.12/DirectStoreHelper.Source.zip)
 
-Version 1.1.11 updates the GPL-2.0 Steam content helper based on DepotDownloader. The archive includes the modified source, build script, tests, dependency lock file and license notices. [Steam content helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.11/SteamContentHelper.Source.tar.gz)
+Version 1.1.12 updates the GPL-2.0 Steam content helper based on DepotDownloader to recognize Steam .NET Framework packages. The archive includes the modified source, build script, tests, dependency lock file and license notices. [Steam content helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.12/SteamContentHelper.Source.tar.gz)
 
 Version 1.1.2 included the original runtime packages. Apple component use and redistribution remain subject to the supplied Apple license, including its noncommercial restrictions. Component notices and provenance are inside the runtime packages.
 

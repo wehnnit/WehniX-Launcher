@@ -8,15 +8,17 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.11** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.11/WehniX-Launcher-1.1.11.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.11)
+**WehniX Launcher 1.1.12** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.12/WehniX-Launcher-1.1.12.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.12)
 
 ![WehniX Launcher library](assets/launcher-library.png)
 
 ## Resume a stopped Steam download
 
-If you saw a missing file list error, update to **1.1.11**, open the game and choose **Resume**. Keep your unfinished download. WehniX checks the files and reuses valid data.
+If **Resume** stops at a prerequisite error after checking files, update to **1.1.12**, reopen the game page and select **Resume**. Keep your download in place. WehniX reuses verified files.
 
-Some Steam licenses include entries with no files in the current public build. Earlier versions could stop the whole download on one of those entries. WehniX now skips them when it has complete build information. We verified the download plan using public metadata for Batman™: Arkham Knight and a simulated license. Full installation and gameplay remain untested for that title.
+WehniX now recognizes six Steam .NET Framework 4.x packages and uses the engine’s managed runtime. We tested a simulated install and retry with the .NET 4.5.2 layout used by Batman™: Arkham Knight. Full installation and gameplay remain unverified. If another setup instruction fails, report the game name and the error, including any Steam depot number shown.
+
+This release also includes the 1.1.11 fix for missing file lists on unpublished Steam entries.
 
 ## Missing components
 
