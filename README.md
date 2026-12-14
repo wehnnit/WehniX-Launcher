@@ -8,9 +8,15 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.13** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.13/WehniX-Launcher-1.1.13.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.13)
+**WehniX Launcher 1.1.14** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.14/WehniX-Launcher-1.1.14.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.14)
 
 ![WehniX Launcher library](assets/launcher-library.png)
+
+## Add a local Windows game
+
+In the desktop **Library**, choose **+ Add Game** at the top left. Pick a trusted game’s own **.exe**, name it and optionally choose a logo. The WehniX icon is the default. Choose **Add Game → Play** to run it in Wine. Keep its folder in place. **Remove from Library** keeps your original files and saves.
+
+Game launchers such as Steam, Epic Games Launcher and GOG Galaxy are unsupported in this picker. Games that require a client may fail to start. Local entries stay on this Mac and do not use store cloud sync.
 
 ## Play with Mods
 
