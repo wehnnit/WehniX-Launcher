@@ -8,9 +8,15 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.14** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.14/WehniX-Launcher-1.1.14.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.14)
+**WehniX Launcher 1.1.16** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.16/WehniX-Launcher-1.1.16.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.16)
 
 ![WehniX Launcher library](assets/launcher-library.png)
+
+## Cloud saves
+
+WehniX connects directly to Steam, Epic Games and GOG for supported cloud saves. Link the account that owns the game. WehniX checks before play and after the game closes. To check manually, close the game and choose **Sync saves now**. Keep the game drive connected until the check finishes. Each store has its own saves and supported titles.
+
+If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.16** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
 
 ## Add a local Windows game
 
@@ -29,7 +35,7 @@ Open an installed Windows game from Steam, Epic Games or GOG and use **Mods → 
 
 For data packs WehniX creates a temporary subfolder named after the chosen pack, then removes unchanged staged files when the game exits. Keep your drive connected and allow room for a copy. Existing files are never replaced. Unknown layouts, installers and file replacement packs are unsupported. Metadata and folder checks cannot guarantee gameplay compatibility or safety.
 
-This update also corrects Steam Cloud save names under macOS directory aliases and prevents empty backup folders after idle sync checks.
+Version 1.1.13 corrected Steam Cloud save names under macOS directory aliases and prevented empty backup folders after idle sync checks.
 
 ## Missing components
 
