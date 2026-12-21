@@ -8,7 +8,9 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.17** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.17/WehniX-Launcher-1.1.17.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.17)
+**WehniX Launcher 1.1.21** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.21/WehniX-Launcher-1.1.21.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.21)
+
+This update fixes sign-in retries, a launch error when switching from an older GPTK environment, and clipped controls in Run Command. Saves in the older environment stay separate.
 
 Settings and game pages use two columns on wide windows and one column on smaller windows. Stores and Activity stay centered as you resize.
 
@@ -20,7 +22,7 @@ WehniX connects directly to Steam, Epic Games and GOG for supported cloud saves.
 
 If another operation is using your Epic Games or GOG account, save checks and launch requests wait automatically. The game page shows what is running. **Cancel Request** removes only the queued request.
 
-If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.17** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
+If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.21** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
 
 ## Add a local Windows game
 
