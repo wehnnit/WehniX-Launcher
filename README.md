@@ -8,9 +8,9 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.21** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.21/WehniX-Launcher-1.1.21.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.21)
+**WehniX Launcher 1.1.22** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.22/WehniX-Launcher-1.1.22.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.22)
 
-This update fixes sign-in retries, a launch error when switching from an older GPTK environment, and clipped controls in Run Command. Saves in the older environment stay separate.
+This update carries your saved progress across engine and graphics changes. Changing a Windows engine or a graphics option gives a game its own Windows environment; when a title publishes no Steam Cloud save location, no Unity metadata and no store manifest, WehniX now describes the folders that actually hold files in the previous environment and copies them forward through the same verified transfer, with both versions backed up. Steam, Epic Games and GOG, on Wine, the compatible GPTK runtime and the Linux engine. A chosen save folder, a Steam Cloud location or verified Unity metadata still wins.
 
 Settings and game pages use two columns on wide windows and one column on smaller windows. Stores and Activity stay centered as you resize.
 
