@@ -8,9 +8,9 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.22** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.22/WehniX-Launcher-1.1.22.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.22)
+**WehniX Launcher 1.1.23** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.23/WehniX-Launcher-1.1.23.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.23)
 
-This update carries your saved progress across engine and graphics changes. Changing a Windows engine or a graphics option gives a game its own Windows environment; when a title publishes no Steam Cloud save location, no Unity metadata and no store manifest, WehniX now describes the folders that actually hold files in the previous environment and copies them forward through the same verified transfer, with both versions backed up. Steam, Epic Games and GOG, on Wine, the compatible GPTK runtime and the Linux engine. A chosen save folder, a Steam Cloud location or verified Unity metadata still wins.
+This update keeps gamepad input from blocking a launch. The shared controller service could stop answering while it still held its socket folder, so WineBus connections filled its queue and every later launch stopped with **The controller service could not open its input socket.** WehniX now replaces that service with a fresh helper, stops only helpers from its own release cache, and starts the game even when controller input is unavailable.
 
 Settings and game pages use two columns on wide windows and one column on smaller windows. Stores and Activity stay centered as you resize.
 
@@ -22,7 +22,7 @@ WehniX connects directly to Steam, Epic Games and GOG for supported cloud saves.
 
 If another operation is using your Epic Games or GOG account, save checks and launch requests wait automatically. The game page shows what is running. **Cancel Request** removes only the queued request.
 
-If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.21** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
+If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.23** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
 
 ## Add a local Windows game
 
