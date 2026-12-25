@@ -2,6 +2,14 @@
 
 The proprietary launcher license applies only to original WehniX software. Wine, FEX, DXMT, LLVM, Neptune and other components retain their own licenses and source rights.
 
+## Optional MTLD3D runtime in 1.1.25
+
+Choosing MTLD3D downloads [Mach9 Wine and FEX](https://github.com/athei/mach9/releases/tag/v0.4.0), [MTLD3D](https://github.com/athei/mtld3d/releases/tag/v0.20.0) and the ARM64 Steam bridge from [Voile](https://github.com/Zagrios/Voile/releases/tag/v26.3.0-28) directly from the upstream projects.
+
+WehniX supplies three modified Wine ntdll modules under LGPL 2.1 or later. The [module archive and matching Wine source](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.25) include notices, license terms, the patch and rebuild instructions.
+
+## Earlier releases
+
 The 1.1.17 updater reuses verified Wine, Game Porting Toolkit and Linux runtime files from the user’s previous installation. The stock Wine controller driver and SDL library are distributed with corresponding source. [Controller sources](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/wx-wine-11.21.17-controller-sources.tar.gz)
 
 Version 1.1.17 ships the same modified GPL-3.0 Obelisk controller helper with SDL 3.4.18. Its source archive contains the helper source, the SDL release source, licenses, and the build script. [Controller helper source](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/WehniX-Controller-Helper-1.1.4-source.tar.gz)
