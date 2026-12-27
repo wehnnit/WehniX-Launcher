@@ -10,7 +10,7 @@ A native Mac launcher for managing game libraries, Windows runtimes and game ses
 
 **WehniX Launcher 1.1.33** (build 2026122802) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.33/WehniX-Launcher-1.1.33.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.33)
 
-This update refreshes the desktop and controller layouts. Steam rechecks installed files after a failed transfer, and Epic Games and GOG keep track of the account that started each game through shutdown. Existing graphics choices stay in place.
+This update refreshes the desktop and controller layouts. Steam rechecks installed files after a failed transfer. Stop on the game page, in Activity and in the controller layout uses the same account and save checks for each store. Existing graphics choices stay in place.
 
 ![WehniX 1.1.33 desktop with a sample library](assets/launcher-library.png)
 
@@ -41,7 +41,7 @@ If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to th
 
 ## Add a local Windows game
 
-In the desktop **Library**, choose **+ Add Game** at the top left. Pick a trusted game’s own **.exe**, name it and optionally choose a logo. The WehniX icon is the default. Choose **Add Game → Play** to run it in Wine. Keep its folder in place. **Remove from Library** keeps your original files and saves.
+In the desktop **Library**, choose **+ Add Game** in the toolbar. Pick a trusted game’s own **.exe**, name it and optionally choose a logo. The WehniX icon is the default. Choose **Add Game → Play** to run it in Wine. Keep its folder in place. **Remove from Library** keeps your original files and saves.
 
 Game launchers such as Steam, Epic Games Launcher and GOG Galaxy are unsupported in this picker. Games that require a client may fail to start. Local entries stay on this Mac and do not use store cloud sync.
 
@@ -94,8 +94,8 @@ Version 1.1.4 fixes duplicate registrations of the same wired DualSense. For the
 
 | | Windows gaming configuration |
 | --- | --- |
-| Mac | Apple silicon required for the combined bundled gaming configuration. Intel runtime support depends on runtime and game. |
-| macOS | macOS 26.4 or later for the combined bundled gaming configuration. The launcher interface has an older OS floor, but bundled native Wine and Linux D3DMetal require 26.4. |
+| Mac | Use Apple silicon for the full gaming setup. Mullion, MTLD3D, Linux and the Epic Games and GOG download helper require it. Both bundled x86 Wine engines use Rosetta on Apple silicon. |
+| macOS | The launcher interface requires macOS 14 or later. Linux and Epic Games and GOG downloads require macOS 26 or later. The bundled Wine engines, Mullion, MTLD3D and Linux D3DMetal require macOS 26.4 or later. |
 | Memory | 16 GB RAM recommended, with 32 GB or more recommended for demanding games. These are recommendations. A tested minimum has not been established. Current development verification uses an M4 Pro with 48 GB. |
 | Storage | Existing Windows gaming components occupy approximately 2 GB before extraction. Plan for at least 15 GB of free space for app installation and initial runtime setup, plus each game's requirements. Keep 20 GB or more available when updating runtimes. These are storage planning recommendations. Runtime extraction, caches and retained recovery versions vary by usage. |
 | Compatibility | Support varies by game, graphics backend and runtime. Compatibility and performance on every Mac or game have not been established. |
