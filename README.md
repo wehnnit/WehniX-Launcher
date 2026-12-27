@@ -8,7 +8,7 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.31** is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.31/WehniX-Launcher-1.1.31.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.31)
+**WehniX Launcher 1.1.32** (build 2026122801) is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.32/WehniX-Launcher-1.1.32.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.32)
 
 To try it, open a Windows game, select **Wine** under **Engine & graphics**, then choose **MTLD3D**. This runtime uses native ARM64 Wine and FEX and supports compatible Windows titles from Steam, Epic Games, GOG and local files. You can switch back to your previous graphics backend in the same menu.
 
@@ -26,13 +26,21 @@ WehniX connects directly to Steam, Epic Games and GOG for supported cloud saves.
 
 If another operation is using your Epic Games or GOG account, save checks and launch requests wait automatically. The game page shows what is running. **Cancel Request** removes only the queued request.
 
-If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.31** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
+If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.32** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
 
 ## Add a local Windows game
 
 In the desktop **Library**, choose **+ Add Game** at the top left. Pick a trusted game’s own **.exe**, name it and optionally choose a logo. The WehniX icon is the default. Choose **Add Game → Play** to run it in Wine. Keep its folder in place. **Remove from Library** keeps your original files and saves.
 
 Game launchers such as Steam, Epic Games Launcher and GOG Galaxy are unsupported in this picker. Games that require a client may fail to start. Local entries stay on this Mac and do not use store cloud sync.
+
+### Troubleshoot a black screen in a local game
+
+1. Stop the game. Under **Engine & graphics**, select **D3DMetal** and choose **Troubleshoot black screen**. The same action is in the controller layout’s game settings.
+2. This turns on **Use Metal 3 compatibility mode** and **Save Wine & graphics error log** for that game only. Press **Play** again.
+3. Under **Local game** on the desktop game page, choose **Show launch log** while the game runs or after it stops, fails or exits to reveal the latest session log in Finder.
+
+To undo either setting, open **Engine & graphics → Advanced** and turn off **Use Metal 3 compatibility mode** or **Save Wine & graphics error log** separately. Both switches are also in the controller layout’s game settings. The log stays on this Mac and keeps up to 256 KB of sanitized output per launch. Review it for personal information before sharing it. Compatibility varies by game.
 
 ## Play with Mods
 
