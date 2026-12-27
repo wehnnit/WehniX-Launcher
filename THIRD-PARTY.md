@@ -2,9 +2,11 @@
 
 The proprietary launcher license applies only to original WehniX software. Wine, FEX, DXMT, LLVM, Neptune and other components retain their own licenses and source rights.
 
-## Optional MTLD3D runtime in 1.1.25
+## Mullion and MTLD3D
 
-Choosing MTLD3D downloads [Mach9 Wine and FEX](https://github.com/athei/mach9/releases/tag/v0.4.0), [MTLD3D](https://github.com/athei/mtld3d/releases/tag/v0.20.0) and the ARM64 Steam bridge from [Voile](https://github.com/Zagrios/Voile/releases/tag/v26.3.0-28) directly from the upstream projects.
+Starting with 1.1.33, choosing Mullion downloads [Mullion v0.6-alpha](https://github.com/dttdrv/mullion/releases/tag/v0.6-alpha) from its upstream project. [Mullion source and build instructions](https://github.com/dttdrv/mullion/tree/f72fbd72085a84f73190893e5775865c5c7a45b6) are available under LGPL 2.1 or later. The installed runtime includes Mullion’s license, README, LLVM license and DXMT notices in `share/licenses/mullion/`.
+
+The separate [MTLD3D runtime](https://github.com/athei/mtld3d/releases/tag/v0.20.0) downloads automatically on supported Macs. Both engines use [Mach9 Wine and FEX](https://github.com/athei/mach9/releases/tag/v0.4.0) and the ARM64 Steam bridge from [Voile](https://github.com/Zagrios/Voile/releases/tag/v26.3.0-28). WehniX fetches these components from their upstream projects and verifies the downloads and installed files on your Mac.
 
 WehniX supplies three modified Wine ntdll modules under LGPL 2.1 or later. The [module archive and matching Wine source](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.25) include notices, license terms, the patch and rebuild instructions.
 

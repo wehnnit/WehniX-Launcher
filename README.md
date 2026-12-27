@@ -8,17 +8,28 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.32** (build 2026122801) is free for personal, noncommercial use. To update an existing installation, choose **Settings → Updates → Check for Updates**. For a new installation, download the Mac installer. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.32/WehniX-Launcher-1.1.32.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.32)
+**WehniX Launcher 1.1.33** (build 2026122802) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.33/WehniX-Launcher-1.1.33.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.33)
 
-To try it, open a Windows game, select **Wine** under **Engine & graphics**, then choose **MTLD3D**. This runtime uses native ARM64 Wine and FEX and supports compatible Windows titles from Steam, Epic Games, GOG and local files. You can switch back to your previous graphics backend in the same menu.
+This update refreshes the desktop and controller layouts. Steam rechecks installed files after a failed transfer, and Epic Games and GOG keep track of the account that started each game through shutdown. Existing graphics choices stay in place.
 
-After updating on Apple silicon with macOS 26.4 or later, WehniX automatically downloads and verifies MTLD3D in the background (about 205 MB; 2.4 GB of free space needed) alongside the bundled Wine and Linux engines without interrupting play. WehniX checks the Steam bridge on your Mac before activating the runtime, and existing graphics selections stay in place until you choose a different backend.
+![WehniX 1.1.33 desktop with a sample library](assets/launcher-library.png)
 
-MTLD3D handles Direct3D 9 and 32-bit Direct3D 8. Newer games use the runtime’s DXMT or vkd3d-proton components. Compatibility varies by game. The release includes no game files. [Wine source, licenses and build instructions](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.25)
+<details>
+<summary>See the controller layout</summary>
 
-Settings and game pages use two columns on wide windows and one column on smaller windows. Stores and Activity stay centered as you resize.
+![Controller layout with a sample game selected](assets/launcher-console.png)
 
-![WehniX Launcher library](assets/launcher-library.png)
+</details>
+
+## Try Mullion for one game
+
+On an Apple silicon Mac running macOS 26.4 or later, open a Windows game and choose **Engine & graphics → Wine → Mullion · Alpha**. For an imported Windows game, Wine is already selected. You can also install the engine ahead of time in **Settings → Engine & Graphics → Apple silicon engines**.
+
+**Mullion v0.6-alpha** downloads on demand (about 233 MB; allow 2.4 GB free during setup). It has its own ARM64 Wine and FEX runtime and separate Windows environments. It handles Direct3D 9–11 and 64-bit Direct3D 12. If a game has trouble, stop it and choose your previous graphics option in the same menu.
+
+**MTLD3D** remains available separately. WehniX downloads and verifies it automatically in the background on supported Macs (about 205 MB; allow 2.4 GB free). It handles Direct3D 9 and 32-bit Direct3D 8. Newer games use its DXMT or vkd3d-proton components.
+
+Compatibility varies by game. No game files are included. [Component licenses and source](THIRD-PARTY.md) · [Wine modules and build instructions](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.25)
 
 ## Cloud saves
 
@@ -26,7 +37,7 @@ WehniX connects directly to Steam, Epic Games and GOG for supported cloud saves.
 
 If another operation is using your Epic Games or GOG account, save checks and launch requests wait automatically. The game page shows what is running. **Cancel Request** removes only the queued request.
 
-If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to **1.1.32** and retry. The update accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
+If **Dying Light** on Epic Games showed a Steam Cloud path warning, update to the latest version and retry. WehniX accepts the trailing slash in Epic’s save folder. Keep your installed files and saves.
 
 ## Add a local Windows game
 
