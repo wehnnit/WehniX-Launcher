@@ -10,6 +10,10 @@ The separate [MTLD3D runtime](https://github.com/athei/mtld3d/releases/tag/v0.20
 
 WehniX supplies three modified Wine ntdll modules under LGPL 2.1 or later. The [module archive and matching Wine source](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.25) include notices, license terms, the patch and rebuild instructions.
 
+## WX-Wine 11.21.17 wow64cpu module
+
+WehniX supplies a modified Wine 11.21 `wow64cpu.dll` with the Rosetta 2 32-to-64-bit transition workaround (WineHQ bug 60494, using the CrossOver 26.3.0 `lcall`/`lretq` approach) under LGPL 2.1 or later. The [patched source, patch, upstream archive, build recipe and notices](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.35/wx-wine-11.21.17-wow64cpu-sources.tar.gz) accompany the 1.1.35 release. The stock Wine controller libraries and their source above remain unchanged.
+
 ## Earlier releases
 
 The 1.1.17 updater reuses verified Wine, Game Porting Toolkit and Linux runtime files from the user’s previous installation. The stock Wine controller driver and SDL library are distributed with corresponding source. [Controller sources](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.4/wx-wine-11.21.17-controller-sources.tar.gz)

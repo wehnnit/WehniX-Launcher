@@ -8,11 +8,11 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.34** (build 2026122803) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.34/WehniX-Launcher-1.1.34.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.34)
+**WehniX Launcher 1.1.35** (build 2026122804) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.35/WehniX-Launcher-1.1.35.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.35)
 
-This update makes legacy Windows game setup and runtime recovery more dependable. Verified Microsoft .NET Framework 3.5 SP1 installers no longer stop Batman: Arkham City GOTY and other legacy setups when the game environment already has compatible Wine Mono support. Existing graphics choices, engines, saves and installations stay in place.
+This final planned stability release fixes Batman: Arkham City GOTY config mods, the Rosetta 2 32-bit .NET crash under DXMT and detached launcher session lifetimes. Existing graphics choices, engines, saves and installations stay in place.
 
-![WehniX 1.1.34 desktop with a sample library](assets/launcher-library.png)
+![WehniX 1.1.35 desktop with a sample library](assets/launcher-library.png)
 
 <details>
 <summary>See the controller layout</summary>
@@ -21,7 +21,15 @@ This update makes legacy Windows game setup and runtime recovery more dependable
 
 </details>
 
-## Legacy game setup and runtime recovery
+## Arkham City mods, DXMT and detached launchers
+
+**Batman: Arkham City GOTY** and **Arkham Asylum** config packs that provide `BmInput.ini` now load correctly, including on a fresh Windows environment. WehniX creates a complete `BmInput.ini` from the game's own `DefaultInput.ini` when it is missing, leaves `UserInput.ini` writable for `BmLauncher.exe`, adds your bindings in the syntax each file expects and restores the original files after play. Existing encodings, line endings and permissions are preserved. Keep your original mod folder and game files in place.
+
+Under DXMT, 32-bit .NET and Wine Mono programs such as Arkham City's `BmLauncher.exe` could crash in `wow64cpu.dll` during the Rosetta 2 32-to-64-bit transition. The bundled Wine 11.21 engine now includes the compatible `lcall`/`lretq` transition selected only on Apple silicon Rosetta environments. Existing verified 11.21.17 installations are refreshed automatically without changing the engine version or your game environments. MTLD3D is unchanged, and other 32-bit Wine launchers and installers benefit too. [Patched wow64cpu source and build recipe](THIRD-PARTY.md).
+
+Games that launch through a batch file or wrapper now stay active, and linked mod files remain in place, until the Windows environment is idle. If the wrapper exits with a nonzero status while the detached game continues, the session is recorded as exited rather than failed. Genuine startup failures still show their error. Stop remains available while the detached session is waiting.
+
+## Legacy game setup and runtime recovery (since 1.1.34)
 
 **Batman: Arkham City GOTY** and other older Steam releases can stop at `Game setup could not finish dotnetfx35.exe (code 236)`. On Windows 10 that legacy Microsoft .NET Framework 3.5 SP1 installer can fail with Windows code 5100 even when Wine Mono already supplies .NET 3.5 support. In 1.1.34, WehniX verifies the installer bytes, package metadata and quiet arguments against the Steam receipt, confirms the game environment's verified Wine Mono runtime, and continues to DirectX and the remaining setup steps. Update and choose Play again; your game files and existing Windows environment are kept.
 
