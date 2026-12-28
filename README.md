@@ -8,11 +8,11 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.35** (build 2026122804) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.35/WehniX-Launcher-1.1.35.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.35)
+**WehniX Launcher 1.1.36** (build 2026122805) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.36/WehniX-Launcher-1.1.36.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.36)
 
-This final planned stability release fixes Batman: Arkham City GOTY config mods, the Rosetta 2 32-bit .NET crash under DXMT and detached launcher session lifetimes. Existing graphics choices, engines, saves and installations stay in place.
+This stability release keeps Arkham City config mod bindings active alongside the game launcher defaults, clarifies the batch working-directory diagnostic, records long-running wrapper exits accurately and explains the Metal HUD requirement on macOS 26. Existing graphics choices, engines, saves and installations stay in place.
 
-![WehniX 1.1.35 desktop with a sample library](assets/launcher-library.png)
+![WehniX 1.1.36 desktop with a sample library](assets/launcher-library.png)
 
 <details>
 <summary>See the controller layout</summary>
@@ -20,6 +20,16 @@ This final planned stability release fixes Batman: Arkham City GOTY config mods,
 ![Controller layout with a sample game selected](assets/launcher-console.png)
 
 </details>
+
+## Arkham City mod bindings, batch diagnostics and HUD status (1.1.36)
+
+Arkham City and Arkham Asylum load `UserInput.ini` after `BmInput.ini`, and `BmLauncher.exe` regenerates `UserInput.ini` from `Launcher.ini` defaults when its `[Engine.PlayerInput]` section is empty or its `IniVersion` differs. WehniX now prepares `UserInput.ini` with those defaults, the matching `IniVersion` and the mod bindings as append operations, while keeping the `BmInput.ini` overlay. Existing user bindings, encodings, line endings and permissions are preserved, and every touched file is restored after play or crash recovery.
+
+The `SHELL_ExecuteW cannot set directory F:\Binaries\Win32\Win32` log line comes from the game's own `BmLauncher.exe`, whose Play button sets a relative `Win32` working directory while it already runs in `F:\Binaries\Win32`. WehniX starts `RunLauncher.bat` at the game root and the child process sees `F:\Binaries\Win32` once; `BatmanAC.exe` still starts in the inherited folder.
+
+A long-running batch wrapper that exits nonzero after its Windows environment is already idle is now recorded as exited with the wrapper lifetime and status in the launch log. Immediate failures still fail, and Stop remains available while a detached session waits.
+
+The Metal HUD option still passes `MTL_HUD_ENABLED=1` to the game. The MTLD3D 0.20 engine reports that its Metal HUD live rows require macOS 27, so on macOS 26 the HUD can remain hidden, including with HDR content; the game settings now state this truthfully.
 
 ## Arkham City mods, DXMT and detached launchers
 
