@@ -8,11 +8,11 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.33** (build 2026122802) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.33/WehniX-Launcher-1.1.33.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.33)
+**WehniX Launcher 1.1.34** (build 2026122803) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.34/WehniX-Launcher-1.1.34.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.34)
 
-This update refreshes the desktop and controller layouts. Steam rechecks installed files after a failed transfer. Stop on the game page, in Activity and in the controller layout uses the same account and save checks for each store. Existing graphics choices stay in place.
+This update makes legacy Windows game setup and runtime recovery more dependable. Verified Microsoft .NET Framework 3.5 SP1 installers no longer stop Batman: Arkham City GOTY and other legacy setups when the game environment already has compatible Wine Mono support. Existing graphics choices, engines, saves and installations stay in place.
 
-![WehniX 1.1.33 desktop with a sample library](assets/launcher-library.png)
+![WehniX 1.1.34 desktop with a sample library](assets/launcher-library.png)
 
 <details>
 <summary>See the controller layout</summary>
@@ -20,6 +20,12 @@ This update refreshes the desktop and controller layouts. Steam rechecks install
 ![Controller layout with a sample game selected](assets/launcher-console.png)
 
 </details>
+
+## Legacy game setup and runtime recovery
+
+**Batman: Arkham City GOTY** and other older Steam releases can stop at `Game setup could not finish dotnetfx35.exe (code 236)`. On Windows 10 that legacy Microsoft .NET Framework 3.5 SP1 installer can fail with Windows code 5100 even when Wine Mono already supplies .NET 3.5 support. In 1.1.34, WehniX verifies the installer bytes, package metadata and quiet arguments against the Steam receipt, confirms the game environment's verified Wine Mono runtime, and continues to DirectX and the remaining setup steps. Update and choose Play again; your game files and existing Windows environment are kept.
+
+The obsolete AMD Dual-Core Optimizer package from the same legacy install scripts is verified and treated as satisfied on macOS Wine, so it cannot stall setup on Apple silicon. Other AMD installers still run normally. If the Windows .NET runtime is missing or damaged, WehniX repairs it from the verified engine or bundled Wine Mono installer, preserves native Microsoft .NET installations, and reports a clear error when compatible support cannot be established. Corrupt dependency completion receipts are rebuilt from verified inputs without discarding completed Visual C++ work.
 
 ## Try Mullion for one game
 
