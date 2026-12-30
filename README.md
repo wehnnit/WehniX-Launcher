@@ -8,9 +8,14 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.36** (build 2026122805) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.36/WehniX-Launcher-1.1.36.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.36)
+**WehniX Launcher 1.1.37** (build 2026123001) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.37/WehniX-Launcher-1.1.37.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.37)
 
-This stability release keeps Arkham City config mod bindings active alongside the game launcher defaults, clarifies the batch working-directory diagnostic, records long-running wrapper exits accurately and explains the Metal HUD requirement on macOS 26. Existing graphics choices, engines, saves and installations stay in place.
+## What changed in 1.1.37
+
+- **Vulkan (FEX) · Beta** is off by default. On Apple silicon with macOS 26.4 or later, enable it in **Settings → Engine & Graphics**, then select it under **Wine** for a game that uses native Vulkan. Allow about 220 MB to download and 2.4 GB of free space for setup. Compatibility varies by game. Keep using a Direct3D engine for Direct3D games.
+- **Refresh your library** to pick up more Steam licenses, including eligible demos, Epic account titles and GOG games with incomplete details. A partial refresh keeps existing entries. Some titles have no compatible download.
+- **Batch launches** report early failures more reliably when Wine takes time to check whether the game is still running.
+- **Uninstall** now offers two choices. Read the removal summary and back up local saves before confirming.
 
 ![WehniX 1.1.36 desktop with a sample library](assets/launcher-library.png)
 
@@ -98,7 +103,7 @@ If the button appears, use it to download the verified 1.9 GB installer and impo
 
 ## External game storage
 
-Choose **Uninstall** in a Steam game’s details or **Manage → Uninstall** for Epic and GOG. WehniX removes the game directly from its current drive. For an external install, connect the original drive and keep it connected until removal finishes. You don’t need room for a second copy on your Mac. Uninstalling deletes any saves and mods inside the game folder. Saves stored elsewhere and Wine environments are kept.
+Choose **Uninstall** in a Steam game’s details or **Manage → Uninstall** for Epic and GOG. For an external install, keep the original drive connected. **Standard Uninstall** removes the installation, including saves and mods inside the game folder, and keeps separate environments. **Complete Uninstall** also removes verified local data for that game and account, including managed Windows environments and their saves. Cloud sync may cover only some files. Back up anything you want to keep before confirming.
 
 When you install a new Steam, Epic or GOG game through WehniX, choose **This Mac** or **Choose External Drive…**. Select a connected, writable drive in Finder to download the game files directly to it. Reconnect that drive to resume the download, update the game or play.
 
