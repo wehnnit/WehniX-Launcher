@@ -8,11 +8,16 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.38** (build 2026123101) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.38/WehniX-Launcher-1.1.38.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.38)
+**WehniX Launcher 1.1.39** (build 2026123102) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.39/WehniX-Launcher-1.1.39.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.39)
+
+## What changed in 1.1.39
+
+- **Wine diagnostic logs are shared when logging is on.** The local-only logging option is gone. Diagnostic logging now requires Discord sharing consent: every logged Wine game session sends the WehniX developer a sanitized launch log (up to 256 KB) with your display name, verified email address, launcher version, graphics backend, exit status and recognized errors. Home folder paths, email addresses and common token patterns are redacted in the log; game output can still contain other information the game prints. Turn off **Share Wine reports with WehniX via Discord** in Settings to stop sharing and logging.
+- **Existing logging choices need renewed consent.** The disclosure changed, so earlier sharing consent does not count. Until you accept the updated disclosure, logging is off and no Wine output is retained for a report. Turning logging on asks for consent first; once sharing is allowed, your saved logging choices can resume. Showing a session log on this Mac still shows the fixed startup-failure diagnostics.
 
 ## What changed in 1.1.38
 
-- **Optional Wine reports.** When enabling logging, choose **No, Keep Logging Off**, **Log Locally Only**, or **Yes, Enable and Share**. Sharing sends the WehniX developer a Discord DM after each logged Wine game session with your display name, verified email address, launcher version, graphics backend, exit status and recognized errors. Your full log stays on your Mac. Turn off **Share Wine reports with WehniX via Discord** in Settings at any time.
+- **Optional Wine reports.** When enabling logging, WehniX asked for explicit sharing consent and sent the WehniX developer a Discord DM after each logged Wine game session with your display name, verified email address, launcher version, graphics backend, exit status and recognized errors. 1.1.39 replaced the local-only choice with sanitized full-log sharing and requires renewed consent. Turn off **Share Wine reports with WehniX via Discord** in Settings at any time.
 - **Remove games after losing a license.** When a full Steam, Epic or GOG refresh removes a previously verified game, open **Library → All Games** with the same WehniX account. You can uninstall it even after restarting. Reconnect the original drive for external games. An old folder alone cannot establish ownership.
 - **Standard Uninstall** keeps separate saves. Both options remove everything inside the game folder, including saves and mods stored there.
 - **Complete Uninstall** also removes managed saves, environments, settings and caches for that game and account. **Back up unsynced progress first.** If the license is gone, cloud sync is unavailable. Review the warning before choosing **Delete Local Game Data**. If ownership returns during removal, WehniX cancels offline save deletion.
@@ -85,10 +90,10 @@ Game launchers such as Steam, Epic Games Launcher and GOG Galaxy are unsupported
 ### Troubleshoot a black screen in a local game
 
 1. Stop the game. Under **Engine & graphics**, select **D3DMetal** and choose **Troubleshoot black screen**. The same action is in the controller layout’s game settings.
-2. This turns on **Use Metal 3 compatibility mode** and **Save Wine & graphics error log** for that game only. Press **Play** again.
+2. This turns on **Use Metal 3 compatibility mode** and **Send Wine & graphics diagnostic log** for that game only, after asking for sharing consent. Press **Play** again.
 3. Under **Local game** on the desktop game page, choose **Show launch log** while the game runs or after it stops, fails or exits to reveal the latest session log in Finder.
 
-To undo either setting, open **Engine & graphics → Advanced** and turn off **Use Metal 3 compatibility mode** or **Save Wine & graphics error log** separately. Both switches are also in the controller layout’s game settings. The log stays on this Mac and keeps up to 256 KB of sanitized output per launch. Review it for personal information before sharing it. Compatibility varies by game.
+To undo either setting, open **Engine & graphics → Advanced** and turn off **Use Metal 3 compatibility mode** or **Send Wine & graphics diagnostic log** separately. Both switches are also in the controller layout’s game settings. When logging is on and sharing consent is current, each session sends a sanitized log of up to 256 KB, your display name and verified email to WehniX by Discord; when sharing is off, logging is inactive. The local session log still keeps fixed startup-failure diagnostics on this Mac. Review logs for personal information. Compatibility varies by game.
 
 ## Play with Mods
 
