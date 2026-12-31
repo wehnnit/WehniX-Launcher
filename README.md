@@ -8,7 +8,15 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.37** (build 2026123001) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.37/WehniX-Launcher-1.1.37.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.37)
+**WehniX Launcher 1.1.38** (build 2026123101) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.38/WehniX-Launcher-1.1.38.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.38)
+
+## What changed in 1.1.38
+
+- **Optional Wine reports.** When enabling logging, choose **No, Keep Logging Off**, **Log Locally Only**, or **Yes, Enable and Share**. Sharing sends the WehniX developer a Discord DM after each logged Wine game session with your display name, verified email address, launcher version, graphics backend, exit status and recognized errors. Your full log stays on your Mac. Turn off **Share Wine reports with WehniX via Discord** in Settings at any time.
+- **Remove games after losing a license.** When a full Steam, Epic or GOG refresh removes a previously verified game, open **Library → All Games** with the same WehniX account. You can uninstall it even after restarting. Reconnect the original drive for external games. An old folder alone cannot establish ownership.
+- **Standard Uninstall** keeps separate saves. Both options remove everything inside the game folder, including saves and mods stored there.
+- **Complete Uninstall** also removes managed saves, environments, settings and caches for that game and account. **Back up unsynced progress first.** If the license is gone, cloud sync is unavailable. Review the warning before choosing **Delete Local Game Data**. If ownership returns during removal, WehniX cancels offline save deletion.
+- **Unfinished downloads** can be removed from Game files. Steam setup now recognizes verified Visual C++ 2015 installers from depot `228986`. Resume an affected download after updating.
 
 ## What changed in 1.1.37
 
