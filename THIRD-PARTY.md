@@ -2,9 +2,11 @@
 
 The proprietary launcher license applies only to original WehniX software. Wine, FEX, DXMT, LLVM, Neptune and other components retain their own licenses and source rights.
 
-## 1.1.39 components
+## 1.1.40 components
 
-The [distribution release](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.39) is the source location for `SteamContentHelper.Source.tar.gz` and `DirectStoreHelper.Source.zip`. Launcher code changed in 1.1.39; the 1.1.38 resource catalogue and helper sources are unchanged. The optional Vulkan (FEX) beta downloads components from [Mach9 v0.4.0](https://github.com/athei/mach9/releases/tag/v0.4.0), [Voile v26.3.0-28](https://github.com/Zagrios/Voile/releases/tag/v26.3.0-28) and [MetalVulkan v14.0](https://github.com/metalsharp/MetalVulkan/releases/tag/v14.0). See the app’s third-party notices for component licenses.
+The [distribution release](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.40) is the source location for `SteamContentHelper.Source.tar.gz` and `DirectStoreHelper.Source.zip`. Launcher code changed in 1.1.40; the 1.1.38 resource catalogue and helper sources are unchanged. The optional Vulkan (FEX) beta downloads components from [Mach9 v0.4.0](https://github.com/athei/mach9/releases/tag/v0.4.0), [Voile v26.3.0-28](https://github.com/Zagrios/Voile/releases/tag/v26.3.0-28) and [MetalVulkan v14.0](https://github.com/metalsharp/MetalVulkan/releases/tag/v14.0). See the app’s third-party notices for component licenses.
+
+The launcher and updater include [Zstandard 1.5.7](https://github.com/facebook/zstd/tree/f8745da6ff1ad1e7bab384bd1f9d742439278e99) under the BSD 3-Clause license. The app includes the copyright and license in its third-party notices.
 
 ## Mullion and MTLD3D
 

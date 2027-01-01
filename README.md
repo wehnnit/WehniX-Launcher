@@ -8,7 +8,11 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.39** (build 2026123102) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.39/WehniX-Launcher-1.1.39.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.39)
+**WehniX Launcher 1.1.40** (build 2027010101) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.40/WehniX-Launcher-1.1.40.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.40)
+
+## What changed in 1.1.40
+
+WehniX now unpacks Zstandard archives itself. This fixes Vulkan (FEX) installation and repair when the launcher is opened from Finder and cannot find an external `zstd` command. No Homebrew installation is required. If setup stopped while opening the MoltenVK archive, update WehniX and retry the Vulkan (FEX) installation or repair. Existing verified components can be reused.
 
 ## What changed in 1.1.39
 
