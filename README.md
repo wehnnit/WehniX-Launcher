@@ -8,7 +8,13 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.40** (build 2027010101) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.40/WehniX-Launcher-1.1.40.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.40)
+**WehniX Launcher 1.1.41** (build 2027010201) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.41/WehniX-Launcher-1.1.41.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.41)
+
+## What changed in 1.1.41
+
+- Steam, Epic and GOG account rows now show each provider’s logo.
+- Library refresh messages now name the provider, including notices about partial results or incomplete metadata.
+- If a provider returns multiple records for the same game ID, WehniX keeps the last record returned.
 
 ## What changed in 1.1.40
 
