@@ -8,7 +8,14 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.41** (build 2027010201) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.41/WehniX-Launcher-1.1.41.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.41)
+**WehniX Launcher 1.1.42** (build 2027010202) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.42/WehniX-Launcher-1.1.42.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.42)
+
+## What changed in 1.1.42
+
+- **Faster Google and GitHub sign-in.** The system browser opens directly without sequential public account-backend capability checks. Callback validation, single-use codes, stale-attempt checks and durable-session protections remain in place, and provider configuration errors are still explained clearly.
+- **Real store brand marks.** Steam, Epic Games and GOG account rows use bundled provider marks, including new compiled vector Epic Games and GOG assets. Library refresh messages name the provider.
+- **Wine and Linux diagnostic reports.** Opt-in Discord diagnostics now cover Linux sessions as well as Wine. Sharing is off by default and requires renewed consent (disclosure revision 3); logging stays inactive without current consent. Each logged session sends your display name, verified email, launcher version, engine, graphics backend, exit status, recognized error categories and a sanitized launch log up to 256 KB, as `wine-diagnostics.txt`/`wine-log.txt` or `linux-diagnostics.txt`/`linux-log.txt`. Linux `/home/...` paths are redacted in full, including nested paths, along with JSON-quoted credentials, email addresses and common token patterns. Game output can still contain other information the game prints. Turn off **Share Wine and Linux reports with WehniX via Discord** in Settings to stop sharing and logging.
+- **Smoother store connections.** Cancelling an Epic Games or GOG sign-in during helper exchange or catalog activation restores the previous account and does not overwrite a newer connection.
 
 ## What changed in 1.1.41
 
