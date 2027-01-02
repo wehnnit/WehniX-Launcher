@@ -8,7 +8,15 @@
 
 A native Mac launcher for managing game libraries, Windows runtimes and game sessions. When a PlayStation or Xbox controller is connected, an optional console layout opens with the same library and the same per-game configuration; moving the mouse or trackpad returns to the desktop layout. Optional Discord Rich Presence shows launcher pages and the game you are viewing or running when the local Discord app is available.
 
-**WehniX Launcher 1.1.42** (build 2027010202) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.42/WehniX-Launcher-1.1.42.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.42)
+**WehniX Launcher 1.1.43** (build 2027010203) is free for personal, noncommercial use. To update, choose **Settings → Updates → Check for Updates**. [Download for Mac](https://github.com/wehnnit/WehniX-Launcher/releases/download/v1.1.43/WehniX-Launcher-1.1.43.dmg) · [Release notes and checksum](https://github.com/wehnnit/WehniX-Launcher/releases/tag/v1.1.43)
+
+## What changed in 1.1.43
+
+- **Diagnostic reports delivered again.** Fixed the reporting service failure that prevented Wine and Linux diagnostic reports from arriving after 1.1.42. Successful delivery now requires a confirmed Discord message and both expected text attachments: `wine-diagnostics.txt`/`wine-log.txt` or `linux-diagnostics.txt`/`linux-log.txt`.
+- **Clear diagnostic controls and status.** Settings shows sharing and consent-renewal state, the last reporting engine and attempt time, delivery status and attachment confirmation. A new **Send Test Diagnostic Report** action sends one clearly labeled synthetic TEST report for Wine or Linux without reading any game log. Per-game logging preferences stay distinct from the global default, and Console Mode now exposes the same logging control for Wine and Linux.
+- **Linux Stop and cleanup reporting.** Linux reports now survive intentional Stop and runtime or cleanup failures after startup. Oversized lines no longer discard later stdout or stderr, ANSI and CRLF output is normalized, and long JSON credentials and full `/home/...` paths remain redacted.
+- **Safer Steam sessions and uninstall.** Stop continues to work after a library ownership refresh. Pending exits keep uninstall blocked until the exact environment is idle. Removed installations clear stale transfer, verification and Cloud state, and active removals are protected from startup recovery during sign-out/sign-in.
+- **Setup wizard cleanup.** The offline account step no longer renders duplicate Google and GitHub sign-in buttons.
 
 ## What changed in 1.1.42
 

@@ -2,6 +2,10 @@
 
 The proprietary launcher license applies only to original WehniX software. Wine, FEX, DXMT, LLVM, Neptune and other components retain their own licenses and source rights.
 
+## 1.1.43 components
+
+Version 1.1.43 changes launcher code only and reuses the authenticated 358-file resource catalogue (SHA-256 `d6a5bcad143448bdb14da3a701bf74a6afe7ec61668f8eba514122c70800d948`). The unchanged helper source archives `SteamContentHelper.Source.tar.gz` and `DirectStoreHelper.Source.zip` are available in the [1.1.43 distribution release](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.43).
+
 ## 1.1.42 components
 
 Version 1.1.42 changes launcher code and updates `Assets.car` with bundled Epic Games and GOG vector provider marks in the authenticated 358-file resource catalogue (SHA-256 `d6a5bcad143448bdb14da3a701bf74a6afe7ec61668f8eba514122c70800d948`). The unchanged helper source archives `SteamContentHelper.Source.tar.gz` and `DirectStoreHelper.Source.zip` are available in the [1.1.42 distribution release](https://github.com/wehnnit/WehniX-Launcher-Distribution/releases/tag/v1.1.42).
